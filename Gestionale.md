@@ -41,16 +41,35 @@ L'oggetto informativo Convocazione alla seduta non è direttamente accessibile i
 ### Punto ODG
 Il Punto ODG (Ordine del Giorno) rappresenta l'unità informativa di base di una seduta del consiglio.
 
+E' definito da:
+* numero
+* oggetto
+* orario di trattazione
+* materia
+* refrente politico
+* referente tecnico
+* documenti allegati
+* invitati
+* osservazioni
 
-* Documento allegato al punto della seduta
-* Osservazione sul punto della seduta
-* Audizione
-* Utente Politico
-* Utente Tecnico
-* Referenti della seduta
-* Invito a una seduta 
-* Materia del punto alla seduta
-* Votazione
-* Voto
+Il **ciclo di vita** del punto prevede 4 stati:
+* **Bozza** <br> il punto è in fase preliminare ed visibile solo alla segreteria
+* **Pubblicato** <br> il punto è visibile al politico che può inserirne osserveazioni
+* **In corso** <br> il punto è in fase di trattazione nella seduta
+* **Concluso** <br> la trattazione del punto è stata conclusa
+
+Le impostazioni di notifica sono legate al ciclo di vita del punto (intersecato a quello della seduta)
+
+
+###Documento allegato
+###Osservazione sul punto della seduta
+###Audizione
+###Utente Politico
+###Utente Tecnico
+###Utente invitato a una seduta 
+###Invito alla seduta
+###Materia del punto alla seduta
+###Votazione
+###Voto
 * Area collaborativa
 
