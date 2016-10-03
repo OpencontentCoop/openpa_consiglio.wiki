@@ -1,6 +1,6 @@
 Il gestionale è interamente prodotto in eZ Publish-OpenPA: 
 * permette l'[inserimento e la modifica dei contenuti informativi](Dashboard) utilizzati da OpenPA Consiglio, attraverso le api di eZ Publish attraverso le visualizzazioni di oceditorialstuff,
-* espone l'accesso web ad una [area riservate](Area riservate) ad uso dei politici, dei referenti e della segreteria per il confezionamento delle sedute e l'inserimento di allegati e osservazioni nel corso del ciclo di vita di una seduta.
+* espone l'accesso web ad una [aree riservate](Aree riservate) ad uso dei politici, dei referenti e della segreteria per il confezionamento delle sedute e l'inserimento di allegati e osservazioni nel corso del ciclo di vita di una seduta.
 * espone la configurazione e l'accesso a [aree collaborative](Aree collaborative) ad uso dei politici e dei loro team,
 * invia le [notifiche](Notifiche) di pubblicazione e modifica di contenuti,
 * espone pubblicamente delle [API](API) in json per comunicare con le app, 
