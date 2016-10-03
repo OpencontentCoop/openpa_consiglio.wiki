@@ -7,6 +7,7 @@ Il gestionale è interamente prodotto in eZ Publish-OpenPA:
 ## I contenuti informativi previsti da OpenPA Consiglio.
 ### Seduta
 La seduta è il contenitore informativo di quanto occorre all'organo politico per poter svolgere una seduta.
+
 Il ciclo di vita di una seduta prevede 4 stati principali:
 * **Non visibile** <br> la seduta è in fase di elaborazione è visibile unicamente alla segreteria e non è ancora stata calendarizzata ufficialmente. In questa fase avviene la fase istruttoria preliminare dove il presidente dell'organo politico con il segretario impostano la prima bozza dell'ordine del giorno. Quando si è definito l'odg di massima e l'ordine degli invitati la seduta passa alla fase successiva
 * **Non confermata** <br> la seduta è ancora in fase di elaborazione ma è leggibile dai politici. Lo stato serve a informare i partecipanti che sta per essere calendarizzato l'ordine del giorno 
