@@ -10,7 +10,11 @@ La seduta è il contenitore informativo di quanto occorre all'organo politico pe
 
 Il ciclo di vita di una seduta prevede 4 stati principali:
 * **Non visibile** <br> la seduta è in fase di elaborazione è visibile unicamente alla segreteria e non è ancora stata calendarizzata ufficialmente. In questa fase avviene la fase istruttoria preliminare dove il presidente dell'organo politico con il segretario impostano la prima bozza dell'ordine del giorno. Quando si è definito l'odg di massima e l'ordine degli invitati la seduta passa alla fase successiva
-* **Non confermata** <br> la seduta è ancora in fase di elaborazione ma è leggibile dai politici. Lo stato serve a informare i partecipanti che sta per essere calendarizzato l'ordine del giorno 
+* **Non confermata** <br> la seduta è ancora in fase di istruttoria ma è consultabile dai politici. Lo stato serve a informare i partecipanti che sta per essere calendarizzato l'ordine del giorno. Nello stato corrente sono operative le notifiche  ai consiglieri della pubblicazione e delle modifiche dei punti dell'ordine del giorno. I consiglieri possono inserire osservazioni.
+* **Convocata** <br> la seduta è convocata quando è stato asseganto ad essa un numero di protocollo.
+* **No email** <br> stato in cui è sospeso l'invio di notifiche relative ai punti ad eccezione di quelle riguardanti la modifica degli allegati la pubblicazione di un'osservazione e la puubblicazione nuovo punto
+* **In corso** <br> la seduta si sta svolgendo, tutte le interazioni sono effettuabili dal Cruscotto del segretario e visibili nel Monitor di sala
+* **Conclusa** <br> la seduta è stata celebrata. Sono acessibili in questo stato le statstiche sulle presenze e i dati dei verbali e delle votazioni
 
 * Convocazione della seduta
 * Referenti della seduta
