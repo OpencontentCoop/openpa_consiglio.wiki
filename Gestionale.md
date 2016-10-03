@@ -1,4 +1,10 @@
-Il gestionale è interamente prodotto in eZPublish-OpenPA e permette un crud dei contenuti informativi:
+Il gestionale è interamente prodotto in eZPublish-OpenPA: 
+* permette un crud dei contenuti informativi utilizzati da OpenPA Consiglio, attraverso le api di eZPublish e di oceditorialstuff,
+* permette l'accesso personalizzato ai politici, i referenti e la segreteria per il confezionamento delle sedute nel ciclo di vita di una seduta.
+* espone pubblicamente delle [API](API) in json per comunicare con le app, 
+* comunica con un'istanza nodejs locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
+
+I contenuti informativi previsti da OpenPA Consiglio sono:
 * Seduta
 * Convocazione della seduta
 * Referenti della seduta
@@ -14,6 +20,3 @@ Il gestionale è interamente prodotto in eZPublish-OpenPA e permette un crud dei
 * Voto
 * Area collaborativa
 
-Espone pubblicamente delle [API](API) in json.
-
-Comunica con un'istanza nodejs locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
