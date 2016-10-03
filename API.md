@@ -16,27 +16,29 @@ Le api a disposizione del gestionale sono interrogabili via REST con autenticazi
 | `GET api/consiglio/v1/seduta/:Id/votazioni` | Restituisce la lista delle votazioni predisposte per la seduta di cui all’Id richiesto | `:Id` integer Id Seduta |array Votazione |
 |`POST api/consiglio/v1/seduta/:Id/presenza` | Inserimento marcature di presenza nel registro delle presenza della seduta di cui all’Id richiesto | `:Id` integer Id Seduta <br> `?in_out` boolean presente/assente <br> `?type` string tipo di marcatura <br> `?user_id` integer Id Utente/Politico | Presenza |
 | **punto** | | |
-| `GET api/consiglio/v1/punto/:Id` | | |
-| `GET api/consiglio/v1/punto/:Id/documenti` | | |
-| `GET api/consiglio/v1/punto/:Id/osservazioni` | | |
-| `GET api/consiglio/v1/punto/:Id/votazioni` | | |
+| `GET api/consiglio/v1/punto/:Id` | Restituisce il punto di cui all’Id richiesto | `:Id `integer Id Punto  | Punto  |
+| `GET api/consiglio/v1/punto/:Id/documenti` |  Restituisce i documenti allegati al punto di cui all’Id richiesto | `:Id` integer Id Punto  |  array di Osservazione |
+| `GET api/consiglio/v1/punto/:Id/osservazioni` |  Restituisce le osservazioni al punto di cui all’Id richiesto | `:Id` integer Id Punto  |  array di Allegato |
+| `GET api/consiglio/v1/punto/:Id/votazioni` |Restituisce le votazioni relative al punto di cui all’Id richiesto | `:Id` integer Id Punto  |  array di Votazione |
 | **allegato** | | |
-| `GET api/consiglio/v1/allegato/:Id` | | |
-| `GET api/consiglio/v1/allegato/:Id/download` | | |
+| `GET api/consiglio/v1/allegato/:Id` | Restituisce l'allegato di cui all’Id richiesto | `:Id `integer Id Allegato  | Allegato  |
+| `GET api/consiglio/v1/allegato/:Id/download` | Esegue il download dell'allegato di cui all’Id richiesto | `:Id `integer Id Allegato | binary |
 | **osservazione** | | |
-| `GET api/consiglio/v1/osservazione/:Id/download` | | |
+| `GET api/consiglio/v1/osservazione/:Id/download` | Esegue il download dell'osservazione di cui all’Id richiesto | `:Id `integer Id Osservazione | binary |
 | **presenza** | | |
-| `GET api/consiglio/v1/presenza/:Id` | | |
+| `GET api/consiglio/v1/presenza/:Id` | Restituisce il marcatore di presenza di cui all’Id richiesto |`:Id `integer Id Presenza | Presenza|
 | **votazione** | | |
-| `GET api/consiglio/v1/votazione/:Id` | | |
-| `POST api/consiglio/v1/votazione/:Id` | | |
-| `GET api/consiglio/v1/votazione/:Id/user_status/:UserId` | | |
+| `GET api/consiglio/v1/votazione/:Id` | Restituisce la votazione di cui all’Id richiesto |`:Id `integer Id Votazione | Votazione|
+| `POST api/consiglio/v1/votazione/:Id` | Inserisce un voto per la votazione di cui all’Id richiesto | `:Id `integer Id Votazione <br> `?value` string Valore del voto<br> `?user_id` integer Id Utente/Politco| VotoResult |
+| `GET api/consiglio/v1/votazione/:Id/user_status/:UserId` | Restituisce lo stato dell'utente :UserId per la votazione :Id oppure lo stato della votazione se l'utente non ha ancora effettuato il voro| `:Id `integer Id Votazione<br>`:UserId` integer Id Utente | string done, waiting, pending, closed|
 
 LoginResult
 Politico
 LatestData
 Seduta
 Allegato
+Osservazione
 Punto
 Presenza
 Votazione
+VotoResult
