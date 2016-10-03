@@ -4,7 +4,7 @@ Il gestionale è interamente prodotto in eZ Publish-OpenPA:
 * espone la configurazione e l'accesso a [aree collaborative](Aree collaborative) ad uso dei politici e dei loro team,
 * invia le [notifiche](Notifiche) di pubblicazione e modifica di contenuti,
 * espone pubblicamente delle [API](API) in json per comunicare con le app, 
-* comunica con un'istanza nodejs locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
+* comunica con un'istanza [nodejs](Socket event) locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
 
 ## I contenuti informativi previsti da OpenPA Consiglio.
 ### Seduta
