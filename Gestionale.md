@@ -1,6 +1,7 @@
 Il gestionale è interamente prodotto in eZ Publish-OpenPA: 
 * permette un crud dei contenuti informativi utilizzati da OpenPA Consiglio, attraverso le api di eZ Publish attraverso le visualizzazioni di oceditorialstuff,
 * espone l'accesso web ad una area riservate ad useo dei politici, dei referenti e della segreteria per il confezionamento delle sedute e l'inserimento di allegati e osservazioni nel corso del ciclo di vita di una seduta.
+* espone la configurazione e l'accesso a aree riservate ad uso dei politici e dei loro team,
 * espone pubblicamente delle [API](API) in json per comunicare con le app, 
 * comunica con un'istanza nodejs locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
 
@@ -36,7 +37,7 @@ Il **ciclo di vita** di una seduta prevede 4 stati principali:
 * **Conclusa** <br> la seduta è stata celebrata. Sono acessibili in questo stato le statstiche sulle presenze e i dati dei verbali e delle votazioni
 
 ### Convocazione della seduta
-L'oggetto informativo Convocazione alla seduta non è direttamente accessibile in crud ma viene creato/modificato dalla dahboard di seduta. Ha lo scopo di salvare in databse i dati con cui viene prodotto il pdf di convocazione.
+L'oggetto informativo Convocazione alla seduta non è direttamente accessibile in crud ma viene creato/modificato dalla dashboard di seduta. Ha lo scopo di salvare in databse i dati con cui viene prodotto il pdf di convocazione.
 
 ### Punto ODG
 Il Punto ODG (Ordine del Giorno) rappresenta l'unità informativa di base di una seduta del consiglio.
@@ -60,16 +61,20 @@ Il **ciclo di vita** del punto prevede 4 stati:
 
 Le impostazioni di notifica sono legate al ciclo di vita del punto (intersecato a quello della seduta)
 
-
 ###Documento allegato
+Oggetto informativo che include le informazioni legate a un file allegato al punto odg o alla seduta.
+E' composto da:
+* Nome del file
+* File
+* Tipo (secondo un dizionario definito a monte)
+
 ###Osservazione sul punto della seduta
-###Audizione
-###Utente Politico
-###Utente Tecnico
-###Utente invitato a una seduta 
+Oggetto informativo che include le informazioni legate a un'osservazione a un punto della seduta.
+E' composto da:
+* Messaggio testuale
+* Data
+* File
+
 ###Invito alla seduta
-###Materia del punto alla seduta
-###Votazione
-###Voto
-* Area collaborativa
+L'oggetto informativo Invito alla seduta non è direttamente accessibile in crud ma viene creato/modificato dalla dashboard di punto. Ha lo scopo di salvare in database i dati con cui viene prodotto il pdf di invito a un ospite per la trattazione del punto in seduta.
 
