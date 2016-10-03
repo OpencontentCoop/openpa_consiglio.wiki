@@ -8,7 +8,26 @@ Il gestionale è interamente prodotto in eZ Publish-OpenPA:
 ### Seduta
 La seduta è il contenitore informativo di quanto occorre all'organo politico per poter svolgere una seduta.
 
-Il ciclo di vita di una seduta prevede 4 stati principali:
+E' definita da:
+* organo politico
+* luogo di svolgimeno
+* data di svolgimento
+* orario  di svolgimento
+* orario previsto di conclusione
+* numero di protocollo
+* firmatario
+* segretario verbalizzante
+
+Contiene:
+* la lista ordinata di punti all'ordine del giorno
+* eventuali documenti allegati
+
+E' il riferimento per:
+* il registro presenze della seduta
+* la produzione degli attestati di presenza e la relativa liquidazione dei gettoni
+* il registro delle votazioni effettuate
+
+Il **ciclo di vita** di una seduta prevede 4 stati principali:
 * **Non visibile** <br> la seduta è in fase di elaborazione è visibile unicamente alla segreteria e non è ancora stata calendarizzata ufficialmente. In questa fase avviene la fase istruttoria preliminare dove il presidente dell'organo politico con il segretario impostano la prima bozza dell'ordine del giorno. Quando si è definito l'odg di massima e l'ordine degli invitati la seduta passa alla fase successiva
 * **Non confermata** <br> la seduta è ancora in fase di istruttoria ma è consultabile dai politici. Lo stato serve a informare i partecipanti che sta per essere calendarizzato l'ordine del giorno. Nello stato corrente sono operative le notifiche  ai consiglieri della pubblicazione e delle modifiche dei punti dell'ordine del giorno. I consiglieri possono inserire osservazioni.
 * **Convocata** <br> la seduta è convocata quando è stato asseganto ad essa un numero di protocollo.
@@ -16,14 +35,19 @@ Il ciclo di vita di una seduta prevede 4 stati principali:
 * **In corso** <br> la seduta si sta svolgendo, tutte le interazioni sono effettuabili dal Cruscotto del segretario e visibili nel Monitor di sala
 * **Conclusa** <br> la seduta è stata celebrata. Sono acessibili in questo stato le statstiche sulle presenze e i dati dei verbali e delle votazioni
 
-* Convocazione della seduta
-* Referenti della seduta
-* Punto della seduta
+### Convocazione della seduta
+L'oggetto informativo Convocazione alla seduta non è direttamente accessibile in crud ma viene creato/modificato dalla dahboard di seduta. Ha lo scopo di salvare in databse i dati con cui viene prodotto il pdf di convocazione.
+
+### Punto ODG
+Il Punto ODG (Ordine del Giorno) rappresenta l'unità informativa di base di una seduta del consiglio.
+
+
 * Documento allegato al punto della seduta
 * Osservazione sul punto della seduta
 * Audizione
 * Utente Politico
 * Utente Tecnico
+* Referenti della seduta
 * Invito a una seduta 
 * Materia del punto alla seduta
 * Votazione
