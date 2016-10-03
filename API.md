@@ -1,4 +1,4 @@
-Le api a disposizione del gestionale sono interrogabili via REST con autenticazione base e resituiscono oggetti in JSON:
+Le api a disposizione del gestionale sono interrogabili via REST con autenticazione base e restituiscono oggetti in JSON:
 
 |Endpoint | Descrizione  | Parametri accettati  | Valori restituiti  |
 |---|---|---|---|
