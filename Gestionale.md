@@ -14,5 +14,6 @@ Il gestionale è interamente prodotto in eZPublish-OpenPA e permette un crud dei
 * Voto
 * Area collaborativa
 
-Espone pubblicamente delle API in json.
+Espone pubblicamente delle [API](API) in json.
+
 Comunica con un'istanza nodejs locale per l'aggiornamento in tempo reale del cruscotto e del monitor.
