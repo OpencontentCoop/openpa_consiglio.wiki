@@ -1,12 +1,12 @@
 Vengono notificati in broadcast oggetti con struttura:
 
-`
+```
 {
-  sa: "identificativo istanza OpenPA",
+  sa:         "identificativo istanza OpenPA",
   identifier: "identificativo dell'evento",
-  data: {...}
+  data:       {...}
 }
-`
+```
 
 | Identificativo | Sorgente | Data |
 |---|---|---|
