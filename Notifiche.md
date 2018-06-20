@@ -9,7 +9,7 @@
 | Spostamento di un punto in un'altra seduta|email|email|nessuna email|mail cumulativa|
 | Pubblicazione osservazione|email|email|nessuna email|mail istantanea|
 |||||
-**Email che vengono spedite quando la seduta è in stato NO E-MAIL**|**Utenti interessati alla materia del punto**| **Referente politico e referente tecnico della materia del punto** |**Tutti i consiglieri che parteciperanno alla seduta**|**Tipologia di comunicazione**|
+**Email che vengono spedite quando la seduta è in stato CONFERMATA**|**Utenti interessati alla materia del punto**| **Referente politico e referente tecnico della materia del punto** |**Tutti i consiglieri che parteciperanno alla seduta**|**Tipologia di comunicazione**|
 Modifica su allegati|email|email|nessuna email|mail istantanea|Link alla sezione allegati
 Pubblicazione osservazione|email|email|nessuna email|mail istantanea|
 Pubblicazione nuovo punto|email|email|nessuna email|mail istantanea|
